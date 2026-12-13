@@ -1,0 +1,27 @@
+{
+  "name": "シュウチュウタイマー｜集中タイマーと勉強の記録",
+  "short_name": "シュウチュウタイマー",
+  "description": "タイマー：集中（15〜50分）と休憩（3〜15分）、4回ごとの長い休憩を自由に設定。大きな円の残り時間、終わりの音、画面が消えないように（対応端末）。途中で「気がそれた」ボタンを押すと回数を記録。1回終わるごとに、集中できた度（3段階）とひ",
+  "id": "/shuuchuu-timer/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
